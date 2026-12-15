@@ -1,0 +1,34 @@
+version: 2
+updates:
+  - package-ecosystem: 'github-actions'
+    directories:
+      - '/'
+    schedule:
+      interval: 'weekly'
+    labels:
+      - 'dependencies'
+
+  - package-ecosystem: 'npm'
+    directories:
+      - '/app/prompter-ui'
+    schedule:
+      interval: 'weekly'
+    labels:
+      - 'dependencies'
+
+  - package-ecosystem: 'maven'
+    directories:
+      - '/app/prompter-api'
+    schedule:
+      interval: 'weekly'
+    labels:
+      - 'dependencies'
+
+  - package-ecosystem: 'terraform'
+    directories:
+      - '/infrastructure/prompter'
+      - '/infrastructure/prompter-db'
+    schedule:
+      interval: 'weekly'
+    labels:
+      - 'dependencies'
