@@ -4,7 +4,7 @@ terraform {
   required_providers {
     kubernetes = {
       source  = "hashicorp/kubernetes"
-      version = "~> 2.38"
+      version = "~> 3.6"
     }
     # Uncomment if Cloudflare DNS records are needed (create_dns_record = true).
     # cloudflare = {
